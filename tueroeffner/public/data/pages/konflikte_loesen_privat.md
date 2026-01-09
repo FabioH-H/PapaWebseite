@@ -1,0 +1,4 @@
+# Konflikte Privat Lösen
+Im Zusammenleben, egal ob als Paar, als Eltern und Kinder oder Nachbarn, gibt es immer wieder Reibungspunkte, die uns in ein alltägliches Dilemma bringen. Wir sehen uns mit einer Konfliktsituation konfrontiert und haben drei Möglichkeiten sie zu lösen: wie schon im Video „Rahmen“ erwähnt sind diese: Ignorieren, Davonlaufen oder Diskutieren. Meist enden solche Diskussionen in massivem Streit oder ein schwelender Konflikt setzt sich fort.
+
+Der Türöffner bietet Ihnen die Plattform „Eat & Talk“, bei der es in entspannter Atmosphäre bei einem kleinen Essen unter der Anleitung und Moderation des Profis möglich ist, die Ungereimtheiten darzulegen und zu diskutieren. Es gibt dazu klare Spielregeln, deren Einhaltung der Moderator überwacht. Am Ende eines solchen Gespräches soll immer eine Lösung stehen, egal wie diese aussieht.

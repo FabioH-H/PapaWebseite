@@ -1,0 +1,35 @@
+/* Schriftart */
+* {
+    font-family: 'Poppins', serif;
+}
+
+/* Überschriften */
+h1 {
+    color: #2d7a9c;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Unter-Überschriften */
+h2 {
+    color: #2d7a9c;
+    text-transform: uppercase;
+    margin-top: 32px;
+    margin-bottom: 10px;
+}
+
+/* Text-Abschnitte (Absatz) */
+p {
+    padding-bottom: 24px;
+    font-size: medium;
+}
+
+/* Links */
+a {
+    color: white;
+}
+
+/* Aufzählungspunkte */
+li {
+    margin-left: 32px;
+}

@@ -1,0 +1,21 @@
+[
+    [
+        {"zitat": "Zitat 1", "author": "Tomas 1"},
+        {"zitat": "Zitat 2", "author": "Tomas 2"},
+        {"zitat": "Zitat 3", "author": "Tomas 3"}
+    ],
+    [
+        {"zitat": "Zitat 4", "author": "Tomas 4"},
+        {"zitat": "Zitat 5", "author": "Tomas 5"},
+        {"zitat": "Zitat 6", "author": "Tomas 6"}
+    ],
+    [
+        {"zitat": "Zitat 7", "author": "Tomas 7"},
+        {"zitat": "Zitat 8", "author": "Tomas 8"}
+    ],
+    [
+        {"zitat": "Zitat 9", "author": "Tomas 9"},
+        {"zitat": "Zitat 10", "author": "Tomas 10"}
+
+    ]
+]
